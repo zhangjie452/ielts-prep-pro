@@ -1,0 +1,672 @@
+{
+  "vocab": [
+    {
+      "word": "abandon",
+      "phonetic": "/əˈbændən/",
+      "meaning": "v. 放弃，抛弃",
+      "example": "They had to abandon the plan due to lack of funds."
+    },
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "meaning": "adj. 抽象的 n. 摘要",
+      "example": "The concept is too abstract for most people to understand."
+    },
+    {
+      "word": "academic",
+      "phonetic": "/ˌækəˈdemɪk/",
+      "meaning": "adj. 学术的，学院的",
+      "example": "She has an impressive academic record."
+    },
+    {
+      "word": "access",
+      "phonetic": "/ˈækses/",
+      "meaning": "n. 通道，访问权 v. 获取",
+      "example": "Students have access to the library online resources."
+    },
+    {
+      "word": "accommodate",
+      "phonetic": "/əˈkɒmədeɪt/",
+      "meaning": "v. 容纳，提供住宿，适应",
+      "example": "The hotel can accommodate up to 500 guests."
+    },
+    {
+      "word": "accurate",
+      "phonetic": "/ˈækjərət/",
+      "meaning": "adj. 准确的，精确的",
+      "example": "We need accurate data for the research."
+    },
+    {
+      "word": "achieve",
+      "phonetic": "/əˈtʃiːv/",
+      "meaning": "v. 实现，达到",
+      "example": "She worked hard to achieve her goals."
+    },
+    {
+      "word": "acknowledge",
+      "phonetic": "/əkˈnɒlɪdʒ/",
+      "meaning": "v. 承认，确认",
+      "example": "He acknowledged his mistake publicly."
+    },
+    {
+      "word": "acquire",
+      "phonetic": "/əˈkwaɪər/",
+      "meaning": "v. 获得，习得",
+      "example": "Children acquire language naturally."
+    },
+    {
+      "word": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "meaning": "v. 适应，改编",
+      "example": "Animals must adapt to changing environments."
+    },
+    {
+      "word": "adequate",
+      "phonetic": "/ˈædɪkwət/",
+      "meaning": "adj. 足够的，适当的",
+      "example": "We need adequate preparation before the exam."
+    },
+    {
+      "word": "adjust",
+      "phonetic": "/əˈdʒʌst/",
+      "meaning": "v. 调整，适应",
+      "example": "You can adjust the volume with this button."
+    },
+    {
+      "word": "administration",
+      "phonetic": "/ədˌmɪnɪˈstreɪʃən/",
+      "meaning": "n. 管理，行政",
+      "example": "The university administration made the decision."
+    },
+    {
+      "word": "adverse",
+      "phonetic": "/ˈædvɜːs/",
+      "meaning": "adj. 不利的，有害的",
+      "example": "The drug has some adverse side effects."
+    },
+    {
+      "word": "advocate",
+      "phonetic": "/ˈædvəkeɪt/",
+      "meaning": "v./n. 提倡，倡导者",
+      "example": "She advocates for environmental protection."
+    },
+    {
+      "word": "affect",
+      "phonetic": "/əˈfekt/",
+      "meaning": "v. 影响，打动",
+      "example": "Climate change affects every country."
+    },
+    {
+      "word": "aggregate",
+      "phonetic": "/ˈæɡrɪɡət/",
+      "meaning": "n./v. 合计，集合",
+      "example": "The aggregate score determines the winner."
+    },
+    {
+      "word": "alternative",
+      "phonetic": "/ɔːlˈtɜːnətɪv/",
+      "meaning": "n./adj. 替代方案，可选的",
+      "example": "We need to find an alternative solution."
+    },
+    {
+      "word": "ambiguous",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "meaning": "adj. 模糊的，歧义的",
+      "example": "The contract contains ambiguous terms."
+    },
+    {
+      "word": "analyse",
+      "phonetic": "/ˈænəlaɪz/",
+      "meaning": "v. 分析",
+      "example": "We need to analyse the data carefully."
+    },
+    {
+      "word": "annual",
+      "phonetic": "/ˈænjuəl/",
+      "meaning": "adj. 年度的",
+      "example": "The annual report shows strong growth."
+    },
+    {
+      "word": "anticipate",
+      "phonetic": "/ænˈtɪsɪpeɪt/",
+      "meaning": "v. 预期，预料",
+      "example": "We anticipate a large turnout at the event."
+    },
+    {
+      "word": "apparent",
+      "phonetic": "/əˈpærənt/",
+      "meaning": "adj. 明显的，表面的",
+      "example": "The benefits are not immediately apparent."
+    },
+    {
+      "word": "approach",
+      "phonetic": "/əˈprəʊtʃ/",
+      "meaning": "n./v. 方法，接近",
+      "example": "We need a new approach to the problem."
+    },
+    {
+      "word": "appropriate",
+      "phonetic": "/əˈprəʊpriət/",
+      "meaning": "adj. 适当的",
+      "example": "Is this an appropriate time to discuss it?"
+    },
+    {
+      "word": "approximate",
+      "phonetic": "/əˈprɒksɪmət/",
+      "meaning": "adj./v. 大约的，接近",
+      "example": "The approximate cost is around 500 dollars."
+    },
+    {
+      "word": "aspect",
+      "phonetic": "/ˈæspekt/",
+      "meaning": "n. 方面",
+      "example": "We must consider every aspect of the problem."
+    },
+    {
+      "word": "assess",
+      "phonetic": "/əˈses/",
+      "meaning": "v. 评估，评定",
+      "example": "Teachers assess students progress regularly."
+    },
+    {
+      "word": "assign",
+      "phonetic": "/əˈsaɪn/",
+      "meaning": "v. 分配，指定",
+      "example": "The manager will assign tasks to the team."
+    },
+    {
+      "word": "assume",
+      "phonetic": "/əˈsjuːm/",
+      "meaning": "v. 假设，承担",
+      "example": "We cannot assume that everyone agrees."
+    },
+    {
+      "word": "attach",
+      "phonetic": "/əˈtætʃ/",
+      "meaning": "v. 附上，连接",
+      "example": "Please attach your CV to the email."
+    },
+    {
+      "word": "attribute",
+      "phonetic": "/əˈtrɪbjuːt/",
+      "meaning": "v./n. 归因于，属性",
+      "example": "She attributes her success to hard work."
+    },
+    {
+      "word": "available",
+      "phonetic": "/əˈveɪləbəl/",
+      "meaning": "adj. 可用的，可获得的",
+      "example": "The book is available in the library."
+    },
+    {
+      "word": "aware",
+      "phonetic": "/əˈweər/",
+      "meaning": "adj. 意识到的，知道的",
+      "example": "Are you aware of the risks involved?"
+    },
+    {
+      "word": "barrier",
+      "phonetic": "/ˈbæriər/",
+      "meaning": "n. 障碍，屏障",
+      "example": "Language can be a barrier to communication."
+    },
+    {
+      "word": "beneficial",
+      "phonetic": "/ˌbenɪˈfɪʃəl/",
+      "meaning": "adj. 有益的",
+      "example": "Exercise is beneficial to your health."
+    },
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪəs/",
+      "meaning": "n. 偏见，偏向",
+      "example": "The study was criticized for selection bias."
+    },
+    {
+      "word": "capability",
+      "phonetic": "/ˌkeɪpəˈbɪlɪti/",
+      "meaning": "n. 能力，才能",
+      "example": "The system has the capability to process large data."
+    },
+    {
+      "word": "category",
+      "phonetic": "/ˈkætəɡəri/",
+      "meaning": "n. 类别，种类",
+      "example": "This falls into a different category."
+    },
+    {
+      "word": "circumstance",
+      "phonetic": "/ˈsɜːkəmstæns/",
+      "meaning": "n. 环境，情况",
+      "example": "Under no circumstances should you lie."
+    },
+    {
+      "word": "collapse",
+      "phonetic": "/kəˈlæps/",
+      "meaning": "v./n. 崩溃，倒塌",
+      "example": "The economy nearly collapsed in the crisis."
+    },
+    {
+      "word": "comprehensive",
+      "phonetic": "/ˌkɒmprɪˈhensɪv/",
+      "meaning": "adj. 全面的，综合的",
+      "example": "We need a comprehensive review of the policy."
+    },
+    {
+      "word": "concentrate",
+      "phonetic": "/ˈkɒnsəntreɪt/",
+      "meaning": "v. 集中，专注",
+      "example": "I find it hard to concentrate with noise."
+    },
+    {
+      "word": "consequence",
+      "phonetic": "/ˈkɒnsɪkwəns/",
+      "meaning": "n. 后果，结果",
+      "example": "You must face the consequences of your actions."
+    },
+    {
+      "word": "consistent",
+      "phonetic": "/kənˈsɪstənt/",
+      "meaning": "adj. 一致的，始终如一的",
+      "example": "His results are consistent with previous studies."
+    },
+    {
+      "word": "constitute",
+      "phonetic": "/ˈkɒnstɪtjuːt/",
+      "meaning": "v. 构成，组成",
+      "example": "Women constitute the majority of the workforce."
+    },
+    {
+      "word": "contemporary",
+      "phonetic": "/kənˈtempərəri/",
+      "meaning": "adj. 当代的，同时代的",
+      "example": "She is a leading contemporary artist."
+    },
+    {
+      "word": "context",
+      "phonetic": "/ˈkɒntekst/",
+      "meaning": "n. 背景，语境",
+      "example": "You need to understand the context of the remark."
+    },
+    {
+      "word": "contradict",
+      "phonetic": "/ˌkɒntrəˈdɪkt/",
+      "meaning": "v. 矛盾，反驳",
+      "example": "The two statements contradict each other."
+    },
+    {
+      "word": "contribute",
+      "phonetic": "/kənˈtrɪbjuːt/",
+      "meaning": "v. 贡献，捐助",
+      "example": "Everyone should contribute to the project."
+    }
+  ],
+  "listening": [
+    {
+      "title": "Section 1: Hotel Reservation",
+      "script": "Good morning, thank you for calling Grand Pacific Hotel. How may I help you? Hi, I would like to make a reservation for next weekend, please. Certainly, sir. May I ask for how many nights? Two nights, Friday and Saturday. Let me check availability... Yes, we have a few rooms available. Would you prefer a single room or a double room? A double room, please. And if possible, I would like one with a sea view. We do have a double room with a sea view available. That is 180 dollars per night, including breakfast. That sounds perfect. I will take it. Great. May I have your name and contact number, please?",
+      "questions": [
+        {
+          "q": "How many nights does the customer want?",
+          "options": [
+            "One night",
+            "Two nights",
+            "Three nights",
+            "A week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What type of room does the customer request?",
+          "options": [
+            "Single room",
+            "Double room with sea view",
+            "Twin room",
+            "Suite"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the price per night?",
+          "options": [
+            "150 dollars",
+            "160 dollars",
+            "180 dollars",
+            "200 dollars"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "Section 2: Campus Tour",
+      "script": "Welcome everyone to the University of Westfield campus tour. My name is Dr. Johnson, and I will be your guide today. We will start our tour at the main library, which is the large glass building right behind me. The library is open 24 hours a day during exam periods and houses over two million books. To your left, you can see the Student Centre, where you can find the cafeteria, the health service, and the counselling office. The cafeteria serves hot meals from 8 a.m. to 7 p.m. on weekdays. The red brick building further down is the Science Block, which contains state-of-the-art laboratories for chemistry, physics, and biology. All first-year science students will have their practical sessions there. Finally, the sports complex is at the far end of the campus. It includes a gym, a swimming pool, and several tennis courts. Membership is free for all registered students.",
+      "questions": [
+        {
+          "q": "What is the main library made of?",
+          "options": [
+            "Red brick",
+            "Glass",
+            "Concrete",
+            "Wood"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How long is the library open during exam periods?",
+          "options": [
+            "12 hours",
+            "18 hours",
+            "24 hours",
+            "8 hours"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where can students find the health service?",
+          "options": [
+            "Science Block",
+            "Main library",
+            "Sports complex",
+            "Student Centre"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "title": "Section 3: Student Discussion",
+      "script": "Anna: Hi Tom, have you started working on the group presentation for the sociology module? Tom: Not yet, Anna. I have been busy with the biology lab report. What is our topic again? Anna: It is the impact of social media on teenage mental health. We need to present our findings in 20 minutes, with slides. Tom: Right. I think we should divide the work. Maybe one of us could focus on the positive effects and the other on the negative effects? Anna: That is a good idea. I can research the negative aspects, like cyberbullying and anxiety caused by excessive screen time. Tom: Then I will cover the positive side, such as how social media helps teenagers stay connected and find support communities. Anna: Perfect. The deadline is next Friday, so let us meet on Wednesday to combine our slides. Tom: Sounds like a plan. I will book a study room in the library for Wednesday at 3 p.m.",
+      "questions": [
+        {
+          "q": "What is the presentation topic?",
+          "options": [
+            "Climate change",
+            "Social media and teenage mental health",
+            "Biology lab results",
+            "University funding"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will Anna research?",
+          "options": [
+            "Positive effects",
+            "History of social media",
+            "Negative aspects",
+            "Marketing strategies"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When do they plan to meet to combine slides?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "Section 4: Lecture on Climate",
+      "script": "Good morning, everyone. Today I would like to discuss the effects of global warming on marine ecosystems. Over the past century, the average temperature of the Earth surface has risen by approximately 1.1 degrees Celsius. While this may not sound like much, it has profound consequences for our oceans. Firstly, rising temperatures cause coral bleaching. When water temperatures exceed certain thresholds, corals expel the algae living in their tissues, causing them to turn white. In 2016 alone, nearly 30 percent of the Great Barrier Reef corals died. Secondly, warmer oceans expand in volume, contributing to sea-level rise. Combined with melting glaciers, global sea levels have risen by about 20 centimetres since 1900, threatening coastal communities worldwide. Thirdly, ocean acidification occurs as the seas absorb more carbon dioxide from the atmosphere. This makes it harder for shellfish and plankton to form their calcium carbonate shells, disrupting the entire marine food chain. In conclusion, the data clearly shows that immediate action is needed to reduce carbon emissions and protect marine biodiversity for future generations.",
+      "questions": [
+        {
+          "q": "How much has the Earth surface temperature risen?",
+          "options": [
+            "0.5 degree Celsius",
+            "1.1 degrees Celsius",
+            "2.0 degrees Celsius",
+            "3.5 degrees Celsius"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What percentage of Great Barrier Reef corals died in 2016?",
+          "options": [
+            "10%",
+            "20%",
+            "30%",
+            "50%"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much have sea levels risen since 1900?",
+          "options": [
+            "About 10 centimetres",
+            "About 20 centimetres",
+            "About 50 centimetres",
+            "About 1 metre"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Rise of Remote Work",
+      "passage": "The COVID-19 pandemic fundamentally changed the way people work. Before 2020, only about 5% of the global workforce worked remotely on a regular basis. By mid-2020, that figure had surged to over 40% in many developed countries. Remote work offers several advantages. Employees save time and money on commuting, which also reduces traffic congestion and carbon emissions. Companies can reduce office costs and access a wider talent pool unrestricted by geography. Studies have shown that remote workers are often more productive, as they experience fewer distractions and can structure their work around their most productive hours. However, remote work also presents challenges. Many workers report feelings of isolation and difficulty maintaining work-life boundaries. Communication can become more difficult without face-to-face interaction, and junior employees may miss out on mentorship opportunities. Some companies have adopted a hybrid model, combining office and remote work, as a compromise. Looking ahead, experts predict that flexible work arrangements will remain common even after the pandemic. A 2023 survey found that 74% of companies plan to permanently adopt hybrid work models, suggesting that the future of work will be more flexible than ever before.",
+      "questions": [
+        {
+          "q": "What percentage of workforce worked remotely before 2020?",
+          "options": [
+            "About 5%",
+            "About 20%",
+            "About 40%",
+            "About 74%"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which is NOT mentioned as a benefit of remote work?",
+          "options": [
+            "Saving commuting time",
+            "Reducing carbon emissions",
+            "Higher salaries",
+            "Access to wider talent pool"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What percentage of companies plan to adopt hybrid work models?",
+          "options": [
+            "40%",
+            "55%",
+            "65%",
+            "74%"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "title": "The History of Chocolate",
+      "passage": "Chocolate has a rich history spanning over 4,000 years. The earliest known use of cacao beans was by the Olmec civilization in present-day Mexico around 1500 BCE, who used them to create a bitter ceremonial drink. The Maya and Aztec civilizations later adopted cacao, considering it a gift from the gods. Cacao beans were so valuable that the Aztecs used them as currency - a turkey could be bought for 100 beans. The Aztec emperor Montezuma reportedly drank up to 50 cups of chocolate per day, believing it gave him energy and wisdom. When Spanish explorers arrived in the Americas in the 16th century, they brought cacao back to Europe. Initially used as medicine, chocolate eventually became popular as a sweetened drink among European aristocrats. The first chocolate bar was created in 1847 by Joseph Fry in England, who discovered that mixing cocoa butter with cocoa powder created a moldable paste. Today, the global chocolate industry is worth over 130 billion dollars annually. However, challenges remain, including concerns about child labour on cocoa farms and the environmental impact of cocoa production. Fair trade and sustainable farming practices are increasingly important for the industry.",
+      "questions": [
+        {
+          "q": "Who were the first known users of cacao beans?",
+          "options": [
+            "The Spanish",
+            "The Maya",
+            "The Aztecs",
+            "The Olmec"
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What did Aztecs use cacao beans for besides drinking?",
+          "options": [
+            "Building materials",
+            "Currency",
+            "Clothing dye",
+            "Medicine only"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When was the first chocolate bar created?",
+          "options": [
+            "1500 BCE",
+            "16th century",
+            "1847",
+            "1901"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "Urban Green Spaces",
+      "passage": "Urban green spaces - parks, gardens, and tree-lined streets - are increasingly recognized as essential components of healthy cities. Research has consistently shown that access to green spaces improves both physical and mental health outcomes. A landmark study published in The Lancet found that people living within 500 metres of a park had a 20% lower risk of developing depression. Green spaces encourage physical activity, reduce stress levels, and provide opportunities for social interaction. Trees in urban areas also improve air quality by filtering pollutants and producing oxygen. Beyond health benefits, urban green spaces provide important environmental services. They reduce the urban heat island effect, where cities become significantly warmer than surrounding rural areas due to concrete and asphalt absorbing heat. Green spaces also help manage stormwater runoff, reducing the risk of flooding. However, access to green spaces remains unequal. Low-income neighbourhoods often have fewer parks and less tree cover than affluent areas. Cities around the world, from Singapore to Copenhagen, are now investing in green infrastructure to address these disparities and create more livable urban environments.",
+      "questions": [
+        {
+          "q": "According to The Lancet study, people living near parks had what lower risk?",
+          "options": [
+            "20% lower risk of depression",
+            "30% lower risk of heart disease",
+            "20% lower risk of cancer",
+            "30% lower risk of obesity"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the urban heat island effect?",
+          "options": [
+            "Cities being warmer than the ocean",
+            "Cities being warmer than surrounding rural areas",
+            "Parks being warmer than streets",
+            "Buildings trapping heat at night"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What problem does the passage identify with green space access?",
+          "options": [
+            "Too many parks in cities",
+            "Unequal access between rich and poor areas",
+            "Green spaces are too expensive",
+            "Trees cause allergies"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "topic": "Describe your hometown",
+      "prompt": "Describe the town or city where you grew up. You should say: Where it is located, What it is known for, What you like and dislike about it, Whether you would like to live there again.",
+      "vocab": [
+        "bustling",
+        "picturesque",
+        "cosmopolitan",
+        "vibrant",
+        "historical landmark",
+        "residential area",
+        "sense of community"
+      ]
+    },
+    {
+      "topic": "A memorable trip",
+      "prompt": "Describe a memorable trip you have taken. You should say: Where you went, Who you went with, What you did there, Why it was memorable.",
+      "vocab": [
+        "breathtaking",
+        "destination",
+        "itinerary",
+        "cultural experience",
+        "off the beaten track",
+        "broaden horizons",
+        "unforgettable"
+      ]
+    },
+    {
+      "topic": "Your favourite book or film",
+      "prompt": "Describe your favourite book or film. You should say: What the book or film is about, When you first read or watched it, Why you like it so much, How it has influenced you.",
+      "vocab": [
+        "plot",
+        "character development",
+        "gripping",
+        "thought-provoking",
+        "masterpiece",
+        "relatable",
+        "emotional impact"
+      ]
+    },
+    {
+      "topic": "Environmental protection",
+      "prompt": "Talk about how individuals can help protect the environment. You should say: What actions individuals can take, Why these actions matter, What challenges people face, How governments can support these efforts.",
+      "vocab": [
+        "sustainable",
+        "carbon footprint",
+        "renewable energy",
+        "conservation",
+        "eco-friendly",
+        "reduce reuse recycle",
+        "raise awareness"
+      ]
+    },
+    {
+      "topic": "Technology in daily life",
+      "prompt": "Describe how technology has changed daily life. You should say: What technologies you use most, How they have changed communication, The positive and negative effects, Your predictions for the future.",
+      "vocab": [
+        "artificial intelligence",
+        "digital revolution",
+        "on the one hand",
+        "instant access",
+        "screen addiction",
+        "double-edged sword",
+        "keep pace with"
+      ]
+    },
+    {
+      "topic": "An important decision",
+      "prompt": "Describe an important decision you made. You should say: What the decision was, Why it was important, How you made the decision, What the outcome was.",
+      "vocab": [
+        "weigh the pros and cons",
+        "turning point",
+        "take the plunge",
+        "second thoughts",
+        "no regrets",
+        "life-changing",
+        "carefully considered"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "type": "Task 1 (Academic)",
+      "title": "Bar Chart: Energy Consumption",
+      "prompt": "The chart below shows the percentage of energy consumption from different sources in a European country between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "tip": "Write at least 150 words. Focus on describing trends (increase/decrease/fluctuate), make comparisons, and do not give personal opinions."
+    },
+    {
+      "type": "Task 1 (Academic)",
+      "title": "Line Graph: Internet Users",
+      "prompt": "The line graph below illustrates the number of internet users per 100 people in three different regions from 2005 to 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "tip": "Use appropriate tense, describe the overall trend for each region, and highlight key differences."
+    },
+    {
+      "type": "Task 2 (Essay)",
+      "title": "Education: University vs. Work",
+      "prompt": "Some people believe that going to university is the best way to succeed in life, while others think that it is better to start work after school. Discuss both views and give your own opinion.",
+      "tip": "Write at least 250 words. Structure: introduction, paragraph for view 1, paragraph for view 2, your opinion, conclusion."
+    },
+    {
+      "type": "Task 2 (Essay)",
+      "title": "Technology: Social Media Impact",
+      "prompt": "Social media has become an integral part of modern life, but many argue it has more negative effects than positive ones. To what extent do you agree or disagree?",
+      "tip": "Consider both sides: positive (connection, information sharing) and negative (addiction, misinformation, privacy). State a clear position."
+    },
+    {
+      "type": "Task 2 (Essay)",
+      "title": "Environment: Government vs. Individual",
+      "prompt": "Environmental problems are too big for individuals to solve. Only governments and large companies can make a real difference. To what extent do you agree or disagree?",
+      "tip": "Discuss roles: government (laws, funding), companies (green technology), individuals (lifestyle choices). Show how they complement each other."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Prep Pro - 雅思备考助手</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="icon">&#x1F4DA;</div>
+      <h1>雅思备考助手<span>IELTS Prep Pro</span></h1>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section"><div class="nav-section-title">总览</div></div>
+      <div class="nav-item active" data-page="dashboard">
+        <span class="emoji">&#x1F3E0;</span>仪表盘
+      </div>
+      <div class="nav-section"><div class="nav-section-title">核心练习</div></div>
+      <div class="nav-item" data-page="vocabulary">
+        <span class="emoji">&#x1F4D6;</span>词汇<span class="badge" id="badge-vocab">0</span>
+      </div>
+      <div class="nav-item" data-page="listening">
+        <span class="emoji">&#x1F3A7;</span>听力
+      </div>
+      <div class="nav-item" data-page="reading">
+        <span class="emoji">&#x1F4C4;</span>阅读
+      </div>
+      <div class="nav-item" data-page="writing">
+        <span class="emoji">&#x270D;&#xFE0F;</span>写作
+      </div>
+      <div class="nav-item" data-page="speaking">
+        <span class="emoji">&#x1F5E3;&#xFE0F;</span>口语
+      </div>
+      <div class="nav-section"><div class="nav-section-title">工具</div></div>
+      <div class="nav-item" data-page="wrongbook">
+        <span class="emoji">&#x1F4DD;</span>错题本
+      </div>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <div class="page active" id="page-dashboard"></div>
+    <div class="page" id="page-vocabulary"></div>
+    <div class="page" id="page-listening"></div>
+    <div class="page" id="page-reading"></div>
+    <div class="page" id="page-writing"></div>
+    <div class="page" id="page-speaking"></div>
+    <div class="page" id="page-wrongbook"></div>
+  </main>
+</div>
+
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
